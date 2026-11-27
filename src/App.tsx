@@ -10,23 +10,23 @@ function App() {
     <>
       <div>
         <a href="https://vitejs.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
+          <img src={viteLogo} className="logo" alt="شعار Vite" />
         </a>
         <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
+          <img src={reactLogo} className="logo react" alt="شعار React" />
         </a>
       </div>
       <h1>Vite + React</h1>
       <div className="card">
         <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
+          العدد هو {count.toLocaleString('ar-EG')}
         </button>
         <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
+          عدّل الملف <code dir="ltr">src/App.tsx</code> واحفظه لتجربة التحديث الفوري (HMR)
         </p>
       </div>
       <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
+        انقر على شعاري Vite و React لمعرفة المزيد
       </p>
     </>
   )
